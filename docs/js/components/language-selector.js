@@ -50,7 +50,7 @@ class LanguageSelector extends HTMLElement {
 
             <div class="menu__item clickable" data-value="italian" data-flag="icons/flag/italian.svg">
               <img class="flag" src="icons/flag/italian.svg" alt="">
-              <h4 class="text-headline text--size-sm">Italian</h4>
+              <h4 class="text-headline text--size-sm">Italienska</h4>
             </div>
 
             <div class="menu__item clickable" data-value="swedish" data-flag="icons/flag/swedish.svg">
