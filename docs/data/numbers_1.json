@@ -6,13 +6,15 @@
       "english": "zero",
       "french": "zéro",
       "swedish": "noll",
-      "portuguese-br": "zero"
+      "portuguese-br": "zero",
+      "italian": "zero"
     },
     "audio": {
       "english": "sound/numbers_1/zero.mp3",
       "french": "sound/numbers_1/zero_fr.mp3",
       "swedish": "sound/numbers_1/zero_sw.mp3",
-      "portuguese-br": "sound/numbers_1/zero_po-br.mp3"
+      "portuguese-br": "sound/numbers_1/zero_po-br.mp3",
+      "italian": "sound/numbers_1/zero_it.mp3"
     }
   },
   {
@@ -22,13 +24,15 @@
       "english": "one",
       "french": "un",
       "swedish": "ett",
-      "portuguese-br": "um"
+      "portuguese-br": "um",
+      "italian": "uno"
     },
     "audio": {
       "english": "sound/numbers_1/one.mp3",
       "french": "sound/numbers_1/one_fr.mp3",
       "swedish": "sound/numbers_1/one_sw.mp3",
-      "portuguese-br": "sound/numbers_1/one_po-br.mp3"
+      "portuguese-br": "sound/numbers_1/one_po-br.mp3",
+      "italian": "sound/numbers_1/one_it.mp3"
     }
   },
   {
@@ -38,13 +42,15 @@
       "english": "two",
       "french": "deux",
       "swedish": "två",
-      "portuguese-br": "dois"
+      "portuguese-br": "dois",
+      "italian": "due"
     },
     "audio": {
       "english": "sound/numbers_1/two.mp3",
       "french": "sound/numbers_1/two_fr.mp3",
       "swedish": "sound/numbers_1/two_sw.mp3",
-      "portuguese-br": "sound/numbers_1/two_po-br.mp3"
+      "portuguese-br": "sound/numbers_1/two_po-br.mp3",
+      "italian": "sound/numbers_1/two_it.mp3"
     }
   },
   {
@@ -54,13 +60,15 @@
       "english": "three",
       "french": "trois",
       "swedish": "tre",
-      "portuguese-br": "três"
+      "portuguese-br": "três",
+      "italian": "tre"
     },
     "audio": {
       "english": "sound/numbers_1/three.mp3",
       "french": "sound/numbers_1/three_fr.mp3",
       "swedish": "sound/numbers_1/three_sw.mp3",
-      "portuguese-br": "sound/numbers_1/three_po-br.mp3"
+      "portuguese-br": "sound/numbers_1/three_po-br.mp3",
+      "italian": "sound/numbers_1/three_it.mp3"
     }
   },
   {
@@ -70,13 +78,15 @@
       "english": "four",
       "french": "quatre",
       "swedish": "fyra",
-      "portuguese-br": "quatro"
+      "portuguese-br": "quatro",
+      "italian": "quattro"
     },
     "audio": {
       "english": "sound/numbers_1/four.mp3",
       "french": "sound/numbers_1/four_fr.mp3",
       "swedish": "sound/numbers_1/four_sw.mp3",
-      "portuguese-br": "sound/numbers_1/four_po-br.mp3"
+      "portuguese-br": "sound/numbers_1/four_po-br.mp3",
+      "italian": "sound/numbers_1/four_it.mp3"
     }
   },
   {
@@ -86,13 +96,15 @@
       "english": "five",
       "french": "cinq",
       "swedish": "fem",
-      "portuguese-br": "cinco"
+      "portuguese-br": "cinco",
+      "italian": "cinque"
     },
     "audio": {
       "english": "sound/numbers_1/five.mp3",
       "french": "sound/numbers_1/five_fr.mp3",
       "swedish": "sound/numbers_1/five_sw.mp3",
-      "portuguese-br": "sound/numbers_1/five_po-br.mp3"
+      "portuguese-br": "sound/numbers_1/five_po-br.mp3",
+      "italian": "sound/numbers_1/five_it.mp3"
     }
   },
   {
@@ -102,13 +114,15 @@
       "english": "six",
       "french": "six",
       "swedish": "sex",
-      "portuguese-br": "seis"
+      "portuguese-br": "seis",
+      "italian": "sei"
     },
     "audio": {
       "english": "sound/numbers_1/six.mp3",
       "french": "sound/numbers_1/six_fr.mp3",
       "swedish": "sound/numbers_1/six_sw.mp3",
-      "portuguese-br": "sound/numbers_1/six_po-br.mp3"
+      "portuguese-br": "sound/numbers_1/six_po-br.mp3",
+      "italian": "sound/numbers_1/six_it.mp3"
     }
   },
   {
@@ -118,13 +132,15 @@
       "english": "seven",
       "french": "sept",
       "swedish": "sju",
-      "portuguese-br": "sete"
+      "portuguese-br": "sete",
+      "italian": "sette"
     },
     "audio": {
       "english": "sound/numbers_1/seven.mp3",
       "french": "sound/numbers_1/seven_fr.mp3",
       "swedish": "sound/numbers_1/seven_sw.mp3",
-      "portuguese-br": "sound/numbers_1/seven_po-br.mp3"
+      "portuguese-br": "sound/numbers_1/seven_po-br.mp3",
+      "italian": "sound/numbers_1/seven_it.mp3"
     }
   },
   {
@@ -134,13 +150,15 @@
       "english": "eight",
       "french": "huit",
       "swedish": "åtta",
-      "portuguese-br": "oito"
+      "portuguese-br": "oito",
+      "italian": "otto"
     },
     "audio": {
       "english": "sound/numbers_1/eight.mp3",
       "french": "sound/numbers_1/eight_fr.mp3",
       "swedish": "sound/numbers_1/eight_sw.mp3",
-      "portuguese-br": "sound/numbers_1/eight_po-br.mp3"
+      "portuguese-br": "sound/numbers_1/eight_po-br.mp3",
+      "italian": "sound/numbers_1/eight_it.mp3"
     }
   },
   {
@@ -150,13 +168,15 @@
       "english": "nine",
       "french": "neuf",
       "swedish": "nio",
-      "portuguese-br": "nove"
+      "portuguese-br": "nove",
+      "italian": "nove"
     },
     "audio": {
       "english": "sound/numbers_1/nine.mp3",
       "french": "sound/numbers_1/nine_fr.mp3",
       "swedish": "sound/numbers_1/nine_sw.mp3",
-      "portuguese-br": "sound/numbers_1/nine_po-br.mp3"
+      "portuguese-br": "sound/numbers_1/nine_po-br.mp3",
+      "italian": "sound/numbers_1/nine_it.mp3"
     }
   }
 ]

@@ -6,13 +6,15 @@
       "english": "big",
       "french": "gros",
       "swedish": "stor",
-      "portuguese-br": "grande"
+      "portuguese-br": "grande",
+      "italian": "grande"
     },
     "audio": {
       "english": "sound/adjectives_1/big.mp3",
       "french": "sound/adjectives_1/big_fr.mp3",
       "swedish": "sound/adjectives_1/big_sw.mp3",
-      "portuguese-br": "sound/adjectives_1/big_po-br.mp3"
+      "portuguese-br": "sound/adjectives_1/big_po-br.mp3",
+      "italian": "sound/adjectives_1/big_it.mp3"
     }
   },
   {
@@ -22,13 +24,15 @@
       "english": "cold",
       "french": "froid",
       "swedish": "kall",
-      "portuguese-br": "frio"
+      "portuguese-br": "frio",
+      "italian": "freddo"
     },
     "audio": {
       "english": "sound/adjectives_1/cold.mp3",
       "french": "sound/adjectives_1/cold_fr.mp3",
       "swedish": "sound/adjectives_1/cold_sw.mp3",
-      "portuguese-br": "sound/adjectives_1/cold_po-br.mp3"
+      "portuguese-br": "sound/adjectives_1/cold_po-br.mp3",
+      "italian": "sound/adjectives_1/cold_it.mp3"
     }
   },
   {
@@ -38,13 +42,15 @@
       "english": "fast",
       "french": "rapide",
       "swedish": "snabb",
-      "portuguese-br": "rápido"
+      "portuguese-br": "rápido",
+      "italian": "veloce"
     },
     "audio": {
       "english": "sound/adjectives_1/fast.mp3",
       "french": "sound/adjectives_1/fast_fr.mp3",
       "swedish": "sound/adjectives_1/fast_sw.mp3",
-      "portuguese-br": "sound/adjectives_1/fast_po-br.mp3"
+      "portuguese-br": "sound/adjectives_1/fast_po-br.mp3",
+      "italian": "sound/adjectives_1/fast_it.mp3"
     }
   },
   {
@@ -54,13 +60,15 @@
       "english": "hard",
       "french": "dur",
       "swedish": "hård",
-      "portuguese-br": "duro"
+      "portuguese-br": "duro",
+      "italian": "duro"
     },
     "audio": {
       "english": "sound/adjectives_1/hard.mp3",
       "french": "sound/adjectives_1/hard_fr.mp3",
       "swedish": "sound/adjectives_1/hard_sw.mp3",
-      "portuguese-br": "sound/adjectives_1/hard_po-br.mp3"
+      "portuguese-br": "sound/adjectives_1/hard_po-br.mp3",
+      "italian": "sound/adjectives_1/hard_it.mp3"
     }
   },
   {
@@ -70,13 +78,15 @@
       "english": "tall",
       "french": "grand",
       "swedish": "lång",
-      "portuguese-br": "alto"
+      "portuguese-br": "alto",
+      "italian": "alto"
     },
     "audio": {
       "english": "sound/adjectives_1/tall.mp3",
       "french": "sound/adjectives_1/tall_fr.mp3",
       "swedish": "sound/adjectives_1/tall_sw.mp3",
-      "portuguese-br": "sound/adjectives_1/tall_po-br.mp3"
+      "portuguese-br": "sound/adjectives_1/tall_po-br.mp3",
+      "italian": "sound/adjectives_1/tall_it.mp3"
     }
   },
   {
@@ -86,13 +96,15 @@
       "english": "short",
       "french": "court",
       "swedish": "kort",
-      "portuguese-br": "curto"
+      "portuguese-br": "curto",
+      "italian": "corto"
     },
     "audio": {
       "english": "sound/adjectives_1/short.mp3",
       "french": "sound/adjectives_1/short_fr.mp3",
       "swedish": "sound/adjectives_1/short_sw.mp3",
-      "portuguese-br": "sound/adjectives_1/short_po-br.mp3"
+      "portuguese-br": "sound/adjectives_1/short_po-br.mp3",
+      "italian": "sound/adjectives_1/short_it.mp3"
     }
   },
   {
@@ -102,13 +114,15 @@
       "english": "slow",
       "french": "lent",
       "swedish": "långsam",
-      "portuguese-br": "lento"
+      "portuguese-br": "lento",
+      "italian": "lento"
     },
     "audio": {
       "english": "sound/adjectives_1/slow.mp3",
       "french": "sound/adjectives_1/slow_fr.mp3",
       "swedish": "sound/adjectives_1/slow_sw.mp3",
-      "portuguese-br": "sound/adjectives_1/slow_po-br.mp3"
+      "portuguese-br": "sound/adjectives_1/slow_po-br.mp3",
+      "italian": "sound/adjectives_1/slow_it.mp3"
     }
   },
   {
@@ -118,13 +132,15 @@
       "english": "small",
       "french": "petit",
       "swedish": "liten",
-      "portuguese-br": "pequeno"
+      "portuguese-br": "pequeno",
+      "italian": "piccolo"
     },
     "audio": {
       "english": "sound/adjectives_1/small.mp3",
       "french": "sound/adjectives_1/small_fr.mp3",
       "swedish": "sound/adjectives_1/small_sw.mp3",
-      "portuguese-br": "sound/adjectives_1/small_po-br.mp3"
+      "portuguese-br": "sound/adjectives_1/small_po-br.mp3",
+      "italian": "sound/adjectives_1/small_it.mp3"
     }
   },
   {
@@ -134,13 +150,15 @@
       "english": "soft",
       "french": "doux",
       "swedish": "mjuk",
-      "portuguese-br": "macio"
+      "portuguese-br": "macio",
+      "italian": "morbido"
     },
     "audio": {
       "english": "sound/adjectives_1/soft.mp3",
       "french": "sound/adjectives_1/soft_fr.mp3",
       "swedish": "sound/adjectives_1/soft_sw.mp3",
-      "portuguese-br": "sound/adjectives_1/soft_po-br.mp3"
+      "portuguese-br": "sound/adjectives_1/soft_po-br.mp3",
+      "italian": "sound/adjectives_1/soft_it.mp3"
     }
   },
   {
@@ -150,13 +168,15 @@
       "english": "hot",
       "french": "chaud",
       "swedish": "varm",
-      "portuguese-br": "quente"
+      "portuguese-br": "quente",
+      "italian": "caldo"
     },
     "audio": {
       "english": "sound/adjectives_1/hot.mp3",
       "french": "sound/adjectives_1/hot_fr.mp3",
       "swedish": "sound/adjectives_1/hot_sw.mp3",
-      "portuguese-br": "sound/adjectives_1/hot_po-br.mp3"
+      "portuguese-br": "sound/adjectives_1/hot_po-br.mp3",
+      "italian": "sound/adjectives_1/hot_it.mp3"
     }
   }
 ]

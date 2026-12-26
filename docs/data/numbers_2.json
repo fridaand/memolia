@@ -6,13 +6,15 @@
       "english": "ten",
       "french": "dix",
       "swedish": "tio",
-      "portuguese-br": "dez"
+      "portuguese-br": "dez",
+      "italian": "dieci"
     },
     "audio": {
       "english": "sound/numbers_2/ten.mp3",
       "french": "sound/numbers_2/ten_fr.mp3",
       "swedish": "sound/numbers_2/ten_sw.mp3",
-      "portuguese-br": "sound/numbers_2/ten_po-br.mp3"
+      "portuguese-br": "sound/numbers_2/ten_po-br.mp3",
+      "italian": "sound/numbers_2/ten_it.mp3"
     }
   },
   {
@@ -22,13 +24,15 @@
       "english": "eleven",
       "french": "onze",
       "swedish": "elva",
-      "portuguese-br": "onze"
+      "portuguese-br": "onze",
+      "italian": "undici"
     },
     "audio": {
       "english": "sound/numbers_2/eleven.mp3",
       "french": "sound/numbers_2/eleven_fr.mp3",
       "swedish": "sound/numbers_2/eleven_sw.mp3",
-      "portuguese-br": "sound/numbers_2/eleven_po-br.mp3"
+      "portuguese-br": "sound/numbers_2/eleven_po-br.mp3",
+      "italian": "sound/numbers_2/eleven_it.mp3"
     }
   },
   {
@@ -38,13 +42,15 @@
       "english": "twelve",
       "french": "douze",
       "swedish": "tolv",
-      "portuguese-br": "doze"
+      "portuguese-br": "doze",
+      "italian": "dodici"
     },
     "audio": {
       "english": "sound/numbers_2/twelve.mp3",
       "french": "sound/numbers_2/twelve_fr.mp3",
       "swedish": "sound/numbers_2/twelve_sw.mp3",
-      "portuguese-br": "sound/numbers_2/twelve_po-br.mp3"
+      "portuguese-br": "sound/numbers_2/twelve_po-br.mp3",
+      "italian": "sound/numbers_2/twelve_it.mp3"
     }
   },
   {
@@ -54,13 +60,15 @@
       "english": "thirteen",
       "french": "treize",
       "swedish": "tretton",
-      "portuguese-br": "treze"
+      "portuguese-br": "treze",
+      "italian": "tredici"
     },
     "audio": {
       "english": "sound/numbers_2/thirteen.mp3",
       "french": "sound/numbers_2/thirteen_fr.mp3",
       "swedish": "sound/numbers_2/thirteen_sw.mp3",
-      "portuguese-br": "sound/numbers_2/thirteen_po-br.mp3"
+      "portuguese-br": "sound/numbers_2/thirteen_po-br.mp3",
+      "italian": "sound/numbers_2/thirteen_it.mp3"
     }
   },
   {
@@ -70,13 +78,15 @@
       "english": "fourteen",
       "french": "quatorze",
       "swedish": "fjorton",
-      "portuguese-br": "quatorze"
+      "portuguese-br": "quatorze",
+      "italian": "quattordici"
     },
     "audio": {
       "english": "sound/numbers_2/fourteen.mp3",
       "french": "sound/numbers_2/fourteen_fr.mp3",
       "swedish": "sound/numbers_2/fourteen_sw.mp3",
-      "portuguese-br": "sound/numbers_2/fourteen_po-br.mp3"
+      "portuguese-br": "sound/numbers_2/fourteen_po-br.mp3",
+      "italian": "sound/numbers_2/fourteen_it.mp3"
     }
   },
   {
@@ -86,13 +96,15 @@
       "english": "fifteen",
       "french": "quinze",
       "swedish": "femton",
-      "portuguese-br": "quinze"
+      "portuguese-br": "quinze",
+      "italian": "quindici"
     },
     "audio": {
       "english": "sound/numbers_2/fifteen.mp3",
       "french": "sound/numbers_2/fifteen_fr.mp3",
       "swedish": "sound/numbers_2/fifteen_sw.mp3",
-      "portuguese-br": "sound/numbers_2/fifteen_po-br.mp3"
+      "portuguese-br": "sound/numbers_2/fifteen_po-br.mp3",
+      "italian": "sound/numbers_2/fifteen_it.mp3"
     }
   },
   {
@@ -102,13 +114,15 @@
       "english": "sixteen",
       "french": "seize",
       "swedish": "sexton",
-      "portuguese-br": "dezesseis"
+      "portuguese-br": "dezesseis",
+      "italian": "sedici"
     },
     "audio": {
       "english": "sound/numbers_2/sixteen.mp3",
       "french": "sound/numbers_2/sixteen_fr.mp3",
       "swedish": "sound/numbers_2/sixteen_sw.mp3",
-      "portuguese-br": "sound/numbers_2/sixteen_po-br.mp3"
+      "portuguese-br": "sound/numbers_2/sixteen_po-br.mp3",
+      "italian": "sound/numbers_2/sixteen_it.mp3"
     }
   },
   {
@@ -118,13 +132,15 @@
       "english": "seventeen",
       "french": "dix-sept",
       "swedish": "sjutton",
-      "portuguese-br": "dezessete"
+      "portuguese-br": "dezessete",
+      "italian": "diciassette"
     },
     "audio": {
       "english": "sound/numbers_2/seventeen.mp3",
       "french": "sound/numbers_2/seventeen_fr.mp3",
       "swedish": "sound/numbers_2/seventeen_sw.mp3",
-      "portuguese-br": "sound/numbers_2/seventeen_po-br.mp3"
+      "portuguese-br": "sound/numbers_2/seventeen_po-br.mp3",
+      "italian": "sound/numbers_2/seventeen_it.mp3"
     }
   },
   {
@@ -134,13 +150,15 @@
       "english": "eighteen",
       "french": "dix-huit",
       "swedish": "arton",
-      "portuguese-br": "dezoito"
+      "portuguese-br": "dezoito",
+      "italian": "diciotto"
     },
     "audio": {
       "english": "sound/numbers_2/eighteen.mp3",
       "french": "sound/numbers_2/eighteen_fr.mp3",
       "swedish": "sound/numbers_2/eighteen_sw.mp3",
-      "portuguese-br": "sound/numbers_2/eighteen_po-br.mp3"
+      "portuguese-br": "sound/numbers_2/eighteen_po-br.mp3",
+      "italian": "sound/numbers_2/eighteen_it.mp3"
     }
   },
   {
@@ -150,13 +168,15 @@
       "english": "nineteen",
       "french": "dix-neuf",
       "swedish": "nitton",
-      "portuguese-br": "dezenove"
+      "portuguese-br": "dezenove",
+      "italian": "diciannove"
     },
     "audio": {
       "english": "sound/numbers_2/nineteen.mp3",
       "french": "sound/numbers_2/nineteen_fr.mp3",
       "swedish": "sound/numbers_2/nineteen_sw.mp3",
-      "portuguese-br": "sound/numbers_2/nineteen_po-br.mp3"
+      "portuguese-br": "sound/numbers_2/nineteen_po-br.mp3",
+      "italian": "sound/numbers_2/nineteen_it.mp3"
     }
   }
 ]

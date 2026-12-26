@@ -6,13 +6,15 @@
       "english": "baby",
       "french": "le bébé",
       "swedish": "bebis",
-      "portuguese-br": "o bebê"
+      "portuguese-br": "o bebê",
+      "italian": "neonato"
     },
     "audio": {
       "english": "sound/people_1/baby.mp3",
       "french": "sound/people_1/baby_fr.mp3",
       "swedish": "sound/people_1/baby_sw.mp3",
-      "portuguese-br": "sound/people_1/baby_po-br.mp3"
+      "portuguese-br": "sound/people_1/baby_po-br.mp3",
+      "italian": "sound/people_1/baby_it.mp3"
     }
   },
   {
@@ -22,13 +24,15 @@
       "english": "family",
       "french": "la famille",
       "swedish": "familj",
-      "portuguese-br": "a família"
+      "portuguese-br": "a família",
+      "italian": "famiglia"
     },
     "audio": {
       "english": "sound/people_1/family.mp3",
       "french": "sound/people_1/family_fr.mp3",
       "swedish": "sound/people_1/family_sw.mp3",
-      "portuguese-br": "sound/people_1/family_po-br.mp3"
+      "portuguese-br": "sound/people_1/family_po-br.mp3",
+      "italian": "sound/people_1/family_it.mp3"
     }
   },
   {
@@ -38,13 +42,15 @@
       "english": "friend",
       "french": "l'ami /l'amie",
       "swedish": "vän",
-      "portuguese-br": "e amigue (o amigo/a amiga)"
+      "portuguese-br": "e amigue (o amigo/a amiga)",
+      "italian": "amico / amica"
     },
     "audio": {
       "english": "sound/people_1/friend.mp3",
       "french": "sound/people_1/friend_fr.mp3",
       "swedish": "sound/people_1/friend_sw.mp3",
-      "portuguese-br": "sound/people_1/friend_po-br.mp3"
+      "portuguese-br": "sound/people_1/friend_po-br.mp3",
+      "italian": "sound/people_1/friend_it.mp3"
     }
   },
   {
@@ -54,13 +60,15 @@
       "english": "he",
       "french": "il",
       "swedish": "han",
-      "portuguese-br": "ele"
+      "portuguese-br": "ele",
+      "italian": "lui"
     },
     "audio": {
       "english": "sound/people_1/he.mp3",
       "french": "sound/people_1/he_fr.mp3",
       "swedish": "sound/people_1/he_sw.mp3",
-      "portuguese-br": "sound/people_1/he_po-br.mp3"
+      "portuguese-br": "sound/people_1/he_po-br.mp3",
+      "italian": "sound/people_1/he_it.mp3"
     }
   },
   {
@@ -70,13 +78,15 @@
       "english": "they (neutral)",
       "french": "iel",
       "swedish": "hen",
-      "portuguese-br": "elu"
+      "portuguese-br": "elu",
+      "italian": "loro (neutro)"
     },
     "audio": {
       "english": "sound/people_1/they.mp3",
       "french": "sound/people_1/they_fr.mp3",
       "swedish": "sound/people_1/they_sw.mp3",
-      "portuguese-br": "sound/people_1/they_po-br.mp3"
+      "portuguese-br": "sound/people_1/they_po-br.mp3",
+      "italian": "sound/people_1/they_it.mp3"
     }
   },
   {
@@ -86,13 +96,15 @@
       "english": "I",
       "french": "je",
       "swedish": "jag",
-      "portuguese-br": "eu"
+      "portuguese-br": "eu",
+      "italian": "io"
     },
     "audio": {
       "english": "sound/people_1/i.mp3",
       "french": "sound/people_1/i_fr.mp3",
       "swedish": "sound/people_1/i_sw.mp3",
-      "portuguese-br": "sound/people_1/i_po-br.mp3"
+      "portuguese-br": "sound/people_1/i_po-br.mp3",
+      "italian": "sound/people_1/i_it.mp3"
     }
   },
   {
@@ -102,13 +114,15 @@
       "english": "partner",
       "french": "le partenaire",
       "swedish": "partner",
-      "portuguese-br": "une parceire (o parceiro/a parceira)"
+      "portuguese-br": "une parceire (o parceiro/a parceira)",
+      "italian": "partner"
     },
     "audio": {
       "english": "sound/people_1/partner.mp3",
       "french": "sound/people_1/partner_fr.mp3",
       "swedish": "sound/people_1/partner_sw.mp3",
-      "portuguese-br": "sound/people_1/partner_po-br.mp3"
+      "portuguese-br": "sound/people_1/partner_po-br.mp3",
+      "italian": "sound/people_1/partner_it.mp3"
     }
   },
   {
@@ -118,16 +132,17 @@
       "english": "she",
       "french": "elle",
       "swedish": "hon",
-      "portuguese-br": "ela"
+      "portuguese-br": "ela",
+      "italian": "lei"
     },
     "audio": {
       "english": "sound/people_1/she.mp3",
       "french": "sound/people_1/she_fr.mp3",
       "swedish": "sound/people_1/she_sw.mp3",
-      "portuguese-br": "sound/people_1/she_po-br.mp3"
+      "portuguese-br": "sound/people_1/she_po-br.mp3",
+      "italian": "sound/people_1/she_it.mp3"
     }
   },
-
   {
     "name": "we",
     "image": "images/people_1/we.svg",
@@ -135,13 +150,15 @@
       "english": "we",
       "french": "nous",
       "swedish": "vi",
-      "portuguese-br": "nós"
+      "portuguese-br": "nós",
+      "italian": "noi"
     },
     "audio": {
       "english": "sound/people_1/we.mp3",
       "french": "sound/people_1/we_fr.mp3",
       "swedish": "sound/people_1/we_sw.mp3",
-      "portuguese-br": "sound/people_1/we_po-br.mp3"
+      "portuguese-br": "sound/people_1/we_po-br.mp3",
+      "italian": "sound/people_1/we_it.mp3"
     }
   },
   {
@@ -151,13 +168,15 @@
       "english": "you",
       "french": "vous",
       "swedish": "ni",
-      "portuguese-br": "você"
+      "portuguese-br": "você",
+      "italian": "voi"
     },
     "audio": {
       "english": "sound/people_1/you.mp3",
       "french": "sound/people_1/you_fr.mp3",
       "swedish": "sound/people_1/you_sw.mp3",
-      "portuguese-br": "sound/people_1/you_po-br.mp3"
+      "portuguese-br": "sound/people_1/you_po-br.mp3",
+      "italian": "sound/people_1/you_it.mp3"
     }
   }
 ]

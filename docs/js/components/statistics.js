@@ -118,6 +118,10 @@ class StatisticsModal extends HTMLElement {
         name: "Franska",
         flag: "icons/flag/french-fr.svg",
       },
+      italian: {
+        name: "Italienska",
+        flag: "icons/flag/italian.svg",
+      },
       swedish: {
         name: "Svenska",
         flag: "icons/flag/swedish.svg",
@@ -179,7 +183,13 @@ class StatisticsModal extends HTMLElement {
   } */
 
   getTotalRoundsAllLanguages() {
-    const languages = ["english", "french", "swedish", "portuguese-br"];
+    const languages = [
+      "english",
+      "french",
+      "italian",
+      "swedish",
+      "portuguese-br",
+    ];
 
     return languages.reduce((total, lang) => {
       return (
@@ -193,7 +203,13 @@ class StatisticsModal extends HTMLElement {
   }
 
   getTotalTimeAllLanguages() {
-    const languages = ["english", "french", "swedish", "portuguese-br"];
+    const languages = [
+      "english",
+      "french",
+      "swedish",
+      "italian",
+      "portuguese-br",
+    ];
 
     return languages.reduce((total, lang) => {
       return total + (parseInt(localStorage.getItem("time-" + lang), 10) || 0);

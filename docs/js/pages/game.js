@@ -45,6 +45,7 @@ function updateToggleFlags() {
   const flagMap = {
     english: "icons/flag/english-br.svg",
     french: "icons/flag/french-fr.svg",
+    italian: "icons/flag/italian.svg",
     swedish: "icons/flag/swedish.svg",
     "portuguese-br": "icons/flag/portuguese-br.svg",
   };

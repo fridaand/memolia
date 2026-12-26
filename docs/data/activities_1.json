@@ -6,13 +6,15 @@
       "english": "swim",
       "french": "baignade",
       "swedish": "bada",
-      "portuguese-br": "nadar"
+      "portuguese-br": "nadar",
+      "italian": "nuotare"
     },
     "audio": {
       "english": "sound/activities_1/swim.mp3",
       "french": "sound/activities_1/swim_fr.mp3",
       "swedish": "sound/activities_1/swim_sw.mp3",
-      "portuguese-br": "sound/activities_1/swim_po-br.mp3"
+      "portuguese-br": "sound/activities_1/swim_po-br.mp3",
+      "italian": "sound/activities_1/swim_it.mp3"
     }
   },
   {
@@ -22,13 +24,15 @@
       "english": "exercise",
       "french": "faire de l'exercice",
       "swedish": "träna",
-      "portuguese-br": "fazer exercício"
+      "portuguese-br": "fazer exercício",
+      "italian": "fare esercizio fisico"
     },
     "audio": {
       "english": "sound/activities_1/exercise.mp3",
       "french": "sound/activities_1/exercise_fr.mp3",
       "swedish": "sound/activities_1/exercise_sw.mp3",
-      "portuguese-br": "sound/activities_1/exercise_po-br.mp3"
+      "portuguese-br": "sound/activities_1/exercise_po-br.mp3",
+      "italian": "sound/activities_1/exercise_it.mp3"
     }
   },
   {
@@ -38,13 +42,15 @@
       "english": "read",
       "french": "lire",
       "swedish": "läsa",
-      "portuguese-br": "ler"
+      "portuguese-br": "ler",
+      "italian": "leggere"
     },
     "audio": {
       "english": "sound/activities_1/read.mp3",
       "french": "sound/activities_1/read_fr.mp3",
       "swedish": "sound/activities_1/read_sw.mp3",
-      "portuguese-br": "sound/activities_1/read_po-br.mp3"
+      "portuguese-br": "sound/activities_1/read_po-br.mp3",
+      "italian": "sound/activities_1/read_it.mp3"
     }
   },
   {
@@ -54,13 +60,15 @@
       "english": "cook",
       "french": "cuisiner",
       "swedish": "laga mat",
-      "portuguese-br": "cozinhar"
+      "portuguese-br": "cozinhar",
+      "italian": "cucinare"
     },
     "audio": {
       "english": "sound/activities_1/cook.mp3",
       "french": "sound/activities_1/cook_fr.mp3",
       "swedish": "sound/activities_1/cook_sw.mp3",
-      "portuguese-br": "sound/activities_1/cook_po-br.mp3"
+      "portuguese-br": "sound/activities_1/cook_po-br.mp3",
+      "italian": "sound/activities_1/cook_it.mp3"
     }
   },
   {
@@ -70,13 +78,15 @@
       "english": "bake",
       "french": "faire de la pâtisserie",
       "swedish": "baka",
-      "portuguese-br": "assar"
+      "portuguese-br": "assar",
+      "italian": "preparare dolci"
     },
     "audio": {
       "english": "sound/activities_1/bake.mp3",
       "french": "sound/activities_1/bake_fr.mp3",
       "swedish": "sound/activities_1/bake_sw.mp3",
-      "portuguese-br": "sound/activities_1/bake_po-br.mp3"
+      "portuguese-br": "sound/activities_1/bake_po-br.mp3",
+      "italian": "sound/activities_1/bake_it.mp3"
     }
   },
   {
@@ -86,13 +96,15 @@
       "english": "listen to music",
       "french": "écouter de la musique",
       "swedish": "lyssna på musik",
-      "portuguese-br": "ouvir música"
+      "portuguese-br": "ouvir música",
+      "italian": "ascoltare musica"
     },
     "audio": {
       "english": "sound/activities_1/listen_to_music.mp3",
       "french": "sound/activities_1/listen_to_music_fr.mp3",
       "swedish": "sound/activities_1/listen_to_music_sw.mp3",
-      "portuguese-br": "sound/activities_1/listen_to_music_po-br.mp3"
+      "portuguese-br": "sound/activities_1/listen_to_music_po-br.mp3",
+      "italian": "sound/activities_1/listen_to_music_it.mp3"
     }
   },
   {
@@ -102,13 +114,15 @@
       "english": "go to the cinema",
       "french": "aller au cinéma",
       "swedish": "gå på bio",
-      "portuguese-br": "ir ao cinema"
+      "portuguese-br": "ir ao cinema",
+      "italian": "andare al cinema"
     },
     "audio": {
       "english": "sound/activities_1/cinema.mp3",
       "french": "sound/activities_1/cinema_fr.mp3",
       "swedish": "sound/activities_1/cinema_sw.mp3",
-      "portuguese-br": "sound/activities_1/cinema_po-br.mp3"
+      "portuguese-br": "sound/activities_1/cinema_po-br.mp3",
+      "italian": "sound/activities_1/cinema_it.mp3"
     }
   },
   {
@@ -118,13 +132,15 @@
       "english": "hike",
       "french": "randonnée",
       "swedish": "vandra",
-      "portuguese-br": "caminhada"
+      "portuguese-br": "caminhada",
+      "italian": "fare escursionismo"
     },
     "audio": {
       "english": "sound/activities_1/hike.mp3",
       "french": "sound/activities_1/hike_fr.mp3",
       "swedish": "sound/activities_1/hike_sw.mp3",
-      "portuguese-br": "sound/activities_1/hike_po-br.mp3"
+      "portuguese-br": "sound/activities_1/hike_po-br.mp3",
+      "italian": "sound/activities_1/hike_it.mp3"
     }
   },
   {
@@ -134,13 +150,15 @@
       "english": "go to a restaurant",
       "french": "aller au restaurant",
       "swedish": "gå på restaurang",
-      "portuguese-br": "ir ao restaurante"
+      "portuguese-br": "ir ao restaurante",
+      "italian": "andare al ristorante"
     },
     "audio": {
       "english": "sound/activities_1/restaurant.mp3",
       "french": "sound/activities_1/restaurant_fr.mp3",
       "swedish": "sound/activities_1/restaurant_sw.mp3",
-      "portuguese-br": "sound/activities_1/restaurant_po-br.mp3"
+      "portuguese-br": "sound/activities_1/restaurant_po-br.mp3",
+      "italian": "sound/activities_1/restaurant_it.mp3"
     }
   },
   {
@@ -150,13 +168,15 @@
       "english": "play video games",
       "french": "jouer aux jeux vidéo",
       "swedish": "spela datorspel",
-      "portuguese-br": "jogar videogames"
+      "portuguese-br": "jogar videogames",
+      "italian": "giocare ai videogiochi"
     },
     "audio": {
       "english": "sound/activities_1/play_video_games.mp3",
       "french": "sound/activities_1/play_video_games_fr.mp3",
       "swedish": "sound/activities_1/play_video_games_sw.mp3",
-      "portuguese-br": "sound/activities_1/play_video_games_po-br.mp3"
+      "portuguese-br": "sound/activities_1/play_video_games_po-br.mp3",
+      "italian": "sound/activities_1/play_video_games_it.mp3"
     }
   }
 ]

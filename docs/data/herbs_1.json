@@ -6,13 +6,15 @@
       "english": "basil",
       "french": "le basilic",
       "swedish": "basilika",
-      "portuguese-br": "o manjericão"
+      "portuguese-br": "o manjericão",
+      "italian": "basilico"
     },
     "audio": {
       "english": "sound/herbs_1/basil.mp3",
       "french": "sound/herbs_1/basil_fr.mp3",
       "swedish": "sound/herbs_1/basil_sw.mp3",
-      "portuguese-br": "sound/herbs_1/basil_po-br.mp3"
+      "portuguese-br": "sound/herbs_1/basil_po-br.mp3",
+      "italian": "sound/herbs_1/basil_it.mp3"
     }
   },
   {
@@ -22,13 +24,15 @@
       "english": "chili",
       "french": "le piment",
       "swedish": "chili",
-      "portuguese-br": "a pimenta"
+      "portuguese-br": "a pimenta",
+      "italian": "peperoncino"
     },
     "audio": {
       "english": "sound/herbs_1/chili.mp3",
       "french": "sound/herbs_1/chili_fr.mp3",
       "swedish": "sound/herbs_1/chili_sw.mp3",
-      "portuguese-br": "sound/herbs_1/chili_po-br.mp3"
+      "portuguese-br": "sound/herbs_1/chili_po-br.mp3",
+      "italian": "sound/herbs_1/chili_it.mp3"
     }
   },
   {
@@ -38,13 +42,15 @@
       "english": "coriander",
       "french": "la coriandre",
       "swedish": "koriander",
-      "portuguese-br": "o coentro"
+      "portuguese-br": "o coentro",
+      "italian": "coriandolo"
     },
     "audio": {
       "english": "sound/herbs_1/coriander.mp3",
       "french": "sound/herbs_1/coriander_fr.mp3",
       "swedish": "sound/herbs_1/coriander_sw.mp3",
-      "portuguese-br": "sound/herbs_1/coriander_po-br.mp3"
+      "portuguese-br": "sound/herbs_1/coriander_po-br.mp3",
+      "italian": "sound/herbs_1/coriander_it.mp3"
     }
   },
   {
@@ -54,13 +60,15 @@
       "english": "garlic",
       "french": "l'ail",
       "swedish": "vitlök",
-      "portuguese-br": "o alho"
+      "portuguese-br": "o alho",
+      "italian": "aglio"
     },
     "audio": {
       "english": "sound/herbs_1/garlic.mp3",
       "french": "sound/herbs_1/garlic_fr.mp3",
       "swedish": "sound/herbs_1/garlic_sw.mp3",
-      "portuguese-br": "sound/herbs_1/garlic_po-br.mp3"
+      "portuguese-br": "sound/herbs_1/garlic_po-br.mp3",
+      "italian": "sound/herbs_1/garlic_it.mp3"
     }
   },
   {
@@ -70,13 +78,15 @@
       "english": "ginger",
       "french": "le gingembre",
       "swedish": "ingefära",
-      "portuguese-br": "o gengibre"
+      "portuguese-br": "o gengibre",
+      "italian": "zenzero"
     },
     "audio": {
       "english": "sound/herbs_1/ginger.mp3",
       "french": "sound/herbs_1/ginger_fr.mp3",
       "swedish": "sound/herbs_1/ginger_sw.mp3",
-      "portuguese-br": "sound/herbs_1/ginger_po-br.mp3"
+      "portuguese-br": "sound/herbs_1/ginger_po-br.mp3",
+      "italian": "sound/herbs_1/ginger_it.mp3"
     }
   },
   {
@@ -86,13 +96,15 @@
       "english": "oregano",
       "french": "l'origan",
       "swedish": "oregano",
-      "portuguese-br": "o orégano"
+      "portuguese-br": "o orégano",
+      "italian": "origano"
     },
     "audio": {
       "english": "sound/herbs_1/oregano.mp3",
       "french": "sound/herbs_1/oregano_fr.mp3",
       "swedish": "sound/herbs_1/oregano_sw.mp3",
-      "portuguese-br": "sound/herbs_1/oregano_po-br.mp3"
+      "portuguese-br": "sound/herbs_1/oregano_po-br.mp3",
+      "italian": "sound/herbs_1/oregano_it.mp3"
     }
   },
   {
@@ -102,13 +114,15 @@
       "english": "pepper",
       "french": "le poivre",
       "swedish": "peppar",
-      "portuguese-br": "a pimenta-do-reino"
+      "portuguese-br": "a pimenta-do-reino",
+      "italian": "pepe"
     },
     "audio": {
       "english": "sound/herbs_1/pepper.mp3",
       "french": "sound/herbs_1/pepper_fr.mp3",
       "swedish": "sound/herbs_1/pepper_sw.mp3",
-      "portuguese-br": "sound/herbs_1/pepper_po-br.mp3"
+      "portuguese-br": "sound/herbs_1/pepper_po-br.mp3",
+      "italian": "sound/herbs_1/pepper_it.mp3"
     }
   },
   {
@@ -118,13 +132,15 @@
       "english": "salt",
       "french": "le sel",
       "swedish": "salt",
-      "portuguese-br": "o sal"
+      "portuguese-br": "o sal",
+      "italian": "sale"
     },
     "audio": {
       "english": "sound/herbs_1/salt.mp3",
       "french": "sound/herbs_1/salt_fr.mp3",
       "swedish": "sound/herbs_1/salt_sw.mp3",
-      "portuguese-br": "sound/herbs_1/salt_po-br.mp3"
+      "portuguese-br": "sound/herbs_1/salt_po-br.mp3",
+      "italian": "sound/herbs_1/salt_it.mp3"
     }
   },
   {
@@ -134,13 +150,15 @@
       "english": "sugar",
       "french": "le sucre",
       "swedish": "socker",
-      "portuguese-br": "o açúcar"
+      "portuguese-br": "o açúcar",
+      "italian": "zucchero"
     },
     "audio": {
       "english": "sound/herbs_1/sugar.mp3",
       "french": "sound/herbs_1/sugar_fr.mp3",
       "swedish": "sound/herbs_1/sugar_sw.mp3",
-      "portuguese-br": "sound/herbs_1/sugar_po-br.mp3"
+      "portuguese-br": "sound/herbs_1/sugar_po-br.mp3",
+      "italian": "sound/herbs_1/sugar_it.mp3"
     }
   },
   {
@@ -150,13 +168,15 @@
       "english": "thyme",
       "french": "le thym",
       "swedish": "timjan",
-      "portuguese-br": "o tomilho"
+      "portuguese-br": "o tomilho",
+      "italian": "timo"
     },
     "audio": {
       "english": "sound/herbs_1/thyme.mp3",
       "french": "sound/herbs_1/thyme_fr.mp3",
       "swedish": "sound/herbs_1/thyme_sw.mp3",
-      "portuguese-br": "sound/herbs_1/thyme_po-br.mp3"
+      "portuguese-br": "sound/herbs_1/thyme_po-br.mp3",
+      "italian": "sound/herbs_1/thyme_it.mp3"
     }
   }
 ]

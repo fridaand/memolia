@@ -6,13 +6,15 @@
       "english": "bad",
       "french": "mal",
       "swedish": "dåligt",
-      "portuguese-br": "mal"
+      "portuguese-br": "mal",
+      "italian": "male"
     },
     "audio": {
       "english": "sound/hello_1/bad.mp3",
       "french": "sound/hello_1/bad_fr.mp3",
       "swedish": "sound/hello_1/bad_sw.mp3",
-      "portuguese-br": "sound/hello_1/bad_po-br.mp3"
+      "portuguese-br": "sound/hello_1/bad_po-br.mp3",
+      "italian": "sound/hello_1/bad_it.mp3"
     }
   },
   {
@@ -22,13 +24,15 @@
       "english": "good",
       "french": "bien",
       "swedish": "bra",
-      "portuguese-br": "bem"
+      "portuguese-br": "bem",
+      "italian": "bene"
     },
     "audio": {
       "english": "sound/hello_1/good.mp3",
       "french": "sound/hello_1/good_fr.mp3",
       "swedish": "sound/hello_1/good_sw.mp3",
-      "portuguese-br": "sound/hello_1/good_po-br.mp3"
+      "portuguese-br": "sound/hello_1/good_po-br.mp3",
+      "italian": "sound/hello_1/good_it.mp3"
     }
   },
   {
@@ -38,16 +42,17 @@
       "english": "goodbye",
       "french": "au revoir",
       "swedish": "hej då",
-      "portuguese-br": "tchau"
+      "portuguese-br": "tchau",
+      "italian": "arrivederci"
     },
     "audio": {
       "english": "sound/hello_1/goodbye.mp3",
       "french": "sound/hello_1/goodbye_fr.mp3",
       "swedish": "sound/hello_1/goodbye_sw.mp3",
-      "portuguese-br": "sound/hello_1/goodbye_po-br.mp3"
+      "portuguese-br": "sound/hello_1/goodbye_po-br.mp3",
+      "italian": "sound/hello_1/goodbye_it.mp3"
     }
   },
-
   {
     "name": "hello",
     "image": "images/hello_1/hello.svg",
@@ -55,13 +60,15 @@
       "english": "hello",
       "french": "bonjour",
       "swedish": "hej",
-      "portuguese-br": "olá"
+      "portuguese-br": "olá",
+      "italian": "ciao"
     },
     "audio": {
       "english": "sound/hello_1/hello.mp3",
       "french": "sound/hello_1/hello_fr.mp3",
       "swedish": "sound/hello_1/hello_sw.mp3",
-      "portuguese-br": "sound/hello_1/hello_po-br.mp3"
+      "portuguese-br": "sound/hello_1/hello_po-br.mp3",
+      "italian": "sound/hello_1/hello_it.mp3"
     }
   },
   {
@@ -71,16 +78,17 @@
       "english": "how are you?",
       "french": "ça va?",
       "swedish": "hur mår du?",
-      "portuguese-br": "Tudo bem?"
+      "portuguese-br": "Tudo bem?",
+      "italian": "come stai?"
     },
     "audio": {
       "english": "sound/hello_1/how_are_you.mp3",
       "french": "sound/hello_1/how_are_you_fr.mp3",
       "swedish": "sound/hello_1/how_are_you_sw.mp3",
-      "portuguese-br": "sound/hello_1/how_are_you_po-br.mp3"
+      "portuguese-br": "sound/hello_1/how_are_you_po-br.mp3",
+      "italian": "sound/hello_1/how_are_you_it.mp3"
     }
   },
-
   {
     "name": "I don't know",
     "image": "images/hello_1/i_dont_know.svg",
@@ -88,13 +96,15 @@
       "english": "I don't know",
       "french": "je ne sais pas",
       "swedish": "jag vet inte",
-      "portuguese-br": "não sei"
+      "portuguese-br": "não sei",
+      "italian": "non lo so"
     },
     "audio": {
       "english": "sound/hello_1/i_dont_know.mp3",
       "french": "sound/hello_1/i_dont_know_fr.mp3",
       "swedish": "sound/hello_1/i_dont_know_sw.mp3",
-      "portuguese-br": "sound/hello_1/i_dont_know_po-br.mp3"
+      "portuguese-br": "sound/hello_1/i_dont_know_po-br.mp3",
+      "italian": "sound/hello_1/i_dont_know_it.mp3"
     }
   },
   {
@@ -104,13 +114,15 @@
       "english": "no",
       "french": "non",
       "swedish": "nej",
-      "portuguese-br": "não"
+      "portuguese-br": "não",
+      "italian": "no"
     },
     "audio": {
       "english": "sound/hello_1/no.mp3",
       "french": "sound/hello_1/no_fr.mp3",
       "swedish": "sound/hello_1/no_sw.mp3",
-      "portuguese-br": "sound/hello_1/no_po-br.mp3"
+      "portuguese-br": "sound/hello_1/no_po-br.mp3",
+      "italian": "sound/hello_1/no_it.mp3"
     }
   },
   {
@@ -120,13 +132,15 @@
       "english": "thanks",
       "french": "merci",
       "swedish": "tack",
-      "portuguese-br": "obrigado"
+      "portuguese-br": "obrigado",
+      "italian": "grazie"
     },
     "audio": {
       "english": "sound/hello_1/thanks.mp3",
       "french": "sound/hello_1/thanks_fr.mp3",
       "swedish": "sound/hello_1/thanks_sw.mp3",
-      "portuguese-br": "sound/hello_1/thanks_po-br.mp3"
+      "portuguese-br": "sound/hello_1/thanks_po-br.mp3",
+      "italian": "sound/hello_1/thanks_it.mp3"
     }
   },
   {
@@ -136,13 +150,15 @@
       "english": "yes",
       "french": "oui",
       "swedish": "ja",
-      "portuguese-br": "sim"
+      "portuguese-br": "sim",
+      "italian": "sì"
     },
     "audio": {
       "english": "sound/hello_1/yes.mp3",
       "french": "sound/hello_1/yes_fr.mp3",
       "swedish": "sound/hello_1/yes_sw.mp3",
-      "portuguese-br": "sound/hello_1/yes_po-br.mp3"
+      "portuguese-br": "sound/hello_1/yes_po-br.mp3",
+      "italian": "sound/hello_1/yes_it.mp3"
     }
   },
   {
@@ -152,13 +168,15 @@
       "english": "you're welcome",
       "french": "de rien",
       "swedish": "varsågod",
-      "portuguese-br": "de nada"
+      "portuguese-br": "de nada",
+      "italian": "prego"
     },
     "audio": {
       "english": "sound/hello_1/youre_welcome.mp3",
       "french": "sound/hello_1/youre_welcome_fr.mp3",
       "swedish": "sound/hello_1/youre_welcome_sw.mp3",
-      "portuguese-br": "sound/hello_1/youre_welcome_po-br.mp3"
+      "portuguese-br": "sound/hello_1/youre_welcome_po-br.mp3",
+      "italian": "sound/hello_1/youre_welcome_it.mp3"
     }
   }
 ]

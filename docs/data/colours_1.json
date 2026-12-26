@@ -6,13 +6,15 @@
       "english": "black",
       "french": "noir",
       "swedish": "svart",
-      "portuguese-br": "preto"
+      "portuguese-br": "preto",
+      "italian": "nero"
     },
     "audio": {
       "english": "sound/colours_1/black.mp3",
       "french": "sound/colours_1/black_fr.mp3",
       "swedish": "sound/colours_1/black_sw.mp3",
-      "portuguese-br": "sound/colours_1/black_po-br.mp3"
+      "portuguese-br": "sound/colours_1/black_po-br.mp3",
+      "italian": "sound/colours_1/black_it.mp3"
     }
   },
   {
@@ -22,13 +24,15 @@
       "english": "blue",
       "french": "bleu",
       "swedish": "blå",
-      "portuguese-br": "azul"
+      "portuguese-br": "azul",
+      "italian": "blu"
     },
     "audio": {
       "english": "sound/colours_1/blue.mp3",
       "french": "sound/colours_1/blue_fr.mp3",
       "swedish": "sound/colours_1/blue_sw.mp3",
-      "portuguese-br": "sound/colours_1/blue_po-br.mp3"
+      "portuguese-br": "sound/colours_1/blue_po-br.mp3",
+      "italian": "sound/colours_1/blue_it.mp3"
     }
   },
   {
@@ -38,13 +42,15 @@
       "english": "green",
       "french": "vert",
       "swedish": "grön",
-      "portuguese-br": "verde"
+      "portuguese-br": "verde",
+      "italian": "verde"
     },
     "audio": {
       "english": "sound/colours_1/green.mp3",
       "french": "sound/colours_1/green_fr.mp3",
       "swedish": "sound/colours_1/green_sw.mp3",
-      "portuguese-br": "sound/colours_1/green_po-br.mp3"
+      "portuguese-br": "sound/colours_1/green_po-br.mp3",
+      "italian": "sound/colours_1/green_it.mp3"
     }
   },
   {
@@ -54,13 +60,15 @@
       "english": "grey",
       "french": "gris",
       "swedish": "grå",
-      "portuguese-br": "cinza"
+      "portuguese-br": "cinza",
+      "italian": "grigio"
     },
     "audio": {
       "english": "sound/colours_1/grey.mp3",
       "french": "sound/colours_1/grey_fr.mp3",
       "swedish": "sound/colours_1/grey_sw.mp3",
-      "portuguese-br": "sound/colours_1/grey_po-br.mp3"
+      "portuguese-br": "sound/colours_1/grey_po-br.mp3",
+      "italian": "sound/colours_1/grey_it.mp3"
     }
   },
   {
@@ -70,13 +78,15 @@
       "english": "orange",
       "french": "orange",
       "swedish": "orange",
-      "portuguese-br": "laranja"
+      "portuguese-br": "laranja",
+      "italian": "arancione"
     },
     "audio": {
       "english": "sound/colours_1/orange.mp3",
       "french": "sound/colours_1/orange_fr.mp3",
       "swedish": "sound/colours_1/orange_sw.mp3",
-      "portuguese-br": "sound/colours_1/orange_po-br.mp3"
+      "portuguese-br": "sound/colours_1/orange_po-br.mp3",
+      "italian": "sound/colours_1/orange_it.mp3"
     }
   },
   {
@@ -86,13 +96,15 @@
       "english": "pink",
       "french": "rose",
       "swedish": "rosa",
-      "portuguese-br": "rosa"
+      "portuguese-br": "rosa",
+      "italian": "rosa"
     },
     "audio": {
       "english": "sound/colours_1/pink.mp3",
       "french": "sound/colours_1/pink_fr.mp3",
       "swedish": "sound/colours_1/pink_sw.mp3",
-      "portuguese-br": "sound/colours_1/pink_po-br.mp3"
+      "portuguese-br": "sound/colours_1/pink_po-br.mp3",
+      "italian": "sound/colours_1/pink_it.mp3"
     }
   },
   {
@@ -102,13 +114,15 @@
       "english": "purple",
       "french": "violet",
       "swedish": "lila",
-      "portuguese-br": "roxo"
+      "portuguese-br": "roxo",
+      "italian": "viola"
     },
     "audio": {
       "english": "sound/colours_1/purple.mp3",
       "french": "sound/colours_1/purple_fr.mp3",
       "swedish": "sound/colours_1/purple_sw.mp3",
-      "portuguese-br": "sound/colours_1/purple_po-br.mp3"
+      "portuguese-br": "sound/colours_1/purple_po-br.mp3",
+      "italian": "sound/colours_1/purple_it.mp3"
     }
   },
   {
@@ -118,13 +132,15 @@
       "english": "red",
       "french": "rouge",
       "swedish": "röd",
-      "portuguese-br": "vermelho"
+      "portuguese-br": "vermelho",
+      "italian": "rosso"
     },
     "audio": {
       "english": "sound/colours_1/red.mp3",
       "french": "sound/colours_1/red_fr.mp3",
       "swedish": "sound/colours_1/red_sw.mp3",
-      "portuguese-br": "sound/colours_1/red_po-br.mp3"
+      "portuguese-br": "sound/colours_1/red_po-br.mp3",
+      "italian": "sound/colours_1/red_it.mp3"
     }
   },
   {
@@ -134,13 +150,15 @@
       "english": "white",
       "french": "blanc",
       "swedish": "vit",
-      "portuguese-br": "branco"
+      "portuguese-br": "branco",
+      "italian": "bianco"
     },
     "audio": {
       "english": "sound/colours_1/white.mp3",
       "french": "sound/colours_1/white_fr.mp3",
       "swedish": "sound/colours_1/white_sw.mp3",
-      "portuguese-br": "sound/colours_1/white_po-br.mp3"
+      "portuguese-br": "sound/colours_1/white_po-br.mp3",
+      "italian": "sound/colours_1/white_it.mp3"
     }
   },
   {
@@ -150,13 +168,15 @@
       "english": "yellow",
       "french": "jaune",
       "swedish": "gul",
-      "portuguese-br": "amarelo"
+      "portuguese-br": "amarelo",
+      "italian": "giallo"
     },
     "audio": {
       "english": "sound/colours_1/yellow.mp3",
       "french": "sound/colours_1/yellow_fr.mp3",
       "swedish": "sound/colours_1/yellow_sw.mp3",
-      "portuguese-br": "sound/colours_1/yellow_po-br.mp3"
+      "portuguese-br": "sound/colours_1/yellow_po-br.mp3",
+      "italian": "sound/colours_1/yellow_it.mp3"
     }
   }
 ]

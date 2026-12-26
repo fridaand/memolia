@@ -6,13 +6,15 @@
       "english": "eat",
       "french": "manger",
       "swedish": "äta",
-      "portuguese-br": "comer"
+      "portuguese-br": "comer",
+      "italian": "mangiare"
     },
     "audio": {
       "english": "sound/verbs_1/eat.mp3",
       "french": "sound/verbs_1/eat_fr.mp3",
       "swedish": "sound/verbs_1/eat_sw.mp3",
-      "portuguese-br": "sound/verbs_1/eat_po-br.mp3"
+      "portuguese-br": "sound/verbs_1/eat_po-br.mp3",
+      "italian": "sound/verbs_1/eat_it.mp3"
     }
   },
   {
@@ -22,13 +24,15 @@
       "english": "help",
       "french": "aider",
       "swedish": "hjälpa",
-      "portuguese-br": "ajudar"
+      "portuguese-br": "ajudar",
+      "italian": "aiutare"
     },
     "audio": {
       "english": "sound/verbs_1/help.mp3",
       "french": "sound/verbs_1/help_fr.mp3",
       "swedish": "sound/verbs_1/help_sw.mp3",
-      "portuguese-br": "sound/verbs_1/help_po-br.mp3"
+      "portuguese-br": "sound/verbs_1/help_po-br.mp3",
+      "italian": "sound/verbs_1/help_it.mp3"
     }
   },
   {
@@ -38,13 +42,15 @@
       "english": "hear",
       "french": "entendre",
       "swedish": "höra",
-      "portuguese-br": "ouvir"
+      "portuguese-br": "ouvir",
+      "italian": "sentire"
     },
     "audio": {
       "english": "sound/verbs_1/hear.mp3",
       "french": "sound/verbs_1/hear_fr.mp3",
       "swedish": "sound/verbs_1/hear_sw.mp3",
-      "portuguese-br": "sound/verbs_1/hear_po-br.mp3"
+      "portuguese-br": "sound/verbs_1/hear_po-br.mp3",
+      "italian": "sound/verbs_1/hear_it.mp3"
     }
   },
   {
@@ -54,13 +60,15 @@
       "english": "like",
       "french": "aimer",
       "swedish": "tycka om",
-      "portuguese-br": "gostar"
+      "portuguese-br": "gostar",
+      "italian": "piacere"
     },
     "audio": {
       "english": "sound/verbs_1/like.mp3",
       "french": "sound/verbs_1/like_fr.mp3",
       "swedish": "sound/verbs_1/like_sw.mp3",
-      "portuguese-br": "sound/verbs_1/like_po-br.mp3"
+      "portuguese-br": "sound/verbs_1/like_po-br.mp3",
+      "italian": "sound/verbs_1/like_it.mp3"
     }
   },
   {
@@ -70,13 +78,15 @@
       "english": "see",
       "french": "voir",
       "swedish": "se",
-      "portuguese-br": "ver"
+      "portuguese-br": "ver",
+      "italian": "vedere"
     },
     "audio": {
       "english": "sound/verbs_1/see.mp3",
       "french": "sound/verbs_1/see_fr.mp3",
       "swedish": "sound/verbs_1/see_sw.mp3",
-      "portuguese-br": "sound/verbs_1/see_po-br.mp3"
+      "portuguese-br": "sound/verbs_1/see_po-br.mp3",
+      "italian": "sound/verbs_1/see_it.mp3"
     }
   },
   {
@@ -86,13 +96,15 @@
       "english": "sleep",
       "french": "dormir",
       "swedish": "sova",
-      "portuguese-br": "dormir"
+      "portuguese-br": "dormir",
+      "italian": "dormire"
     },
     "audio": {
       "english": "sound/verbs_1/sleep.mp3",
       "french": "sound/verbs_1/sleep_fr.mp3",
       "swedish": "sound/verbs_1/sleep_sw.mp3",
-      "portuguese-br": "sound/verbs_1/sleep_po-br.mp3"
+      "portuguese-br": "sound/verbs_1/sleep_po-br.mp3",
+      "italian": "sound/verbs_1/sleep_it.mp3"
     }
   },
   {
@@ -102,13 +114,15 @@
       "english": "say",
       "french": "dire",
       "swedish": "säga",
-      "portuguese-br": "dizer"
+      "portuguese-br": "dizer",
+      "italian": "dire"
     },
     "audio": {
       "english": "sound/verbs_1/say.mp3",
       "french": "sound/verbs_1/say_fr.mp3",
       "swedish": "sound/verbs_1/say_sw.mp3",
-      "portuguese-br": "sound/verbs_1/say_po-br.mp3"
+      "portuguese-br": "sound/verbs_1/say_po-br.mp3",
+      "italian": "sound/verbs_1/say_it.mp3"
     }
   },
   {
@@ -118,13 +132,15 @@
       "english": "understand",
       "french": "comprendre",
       "swedish": "förstå",
-      "portuguese-br": "entender"
+      "portuguese-br": "entender",
+      "italian": "capire"
     },
     "audio": {
       "english": "sound/verbs_1/understand.mp3",
       "french": "sound/verbs_1/understand_fr.mp3",
       "swedish": "sound/verbs_1/understand_sw.mp3",
-      "portuguese-br": "sound/verbs_1/understand_po-br.mp3"
+      "portuguese-br": "sound/verbs_1/understand_po-br.mp3",
+      "italian": "sound/verbs_1/understand_it.mp3"
     }
   },
   {
@@ -134,13 +150,15 @@
       "english": "be",
       "french": "être",
       "swedish": "vara",
-      "portuguese-br": "ser"
+      "portuguese-br": "ser",
+      "italian": "essere"
     },
     "audio": {
       "english": "sound/verbs_1/be.mp3",
       "french": "sound/verbs_1/be_fr.mp3",
       "swedish": "sound/verbs_1/be_sw.mp3",
-      "portuguese-br": "sound/verbs_1/be_po-br.mp3"
+      "portuguese-br": "sound/verbs_1/be_po-br.mp3",
+      "italian": "sound/verbs_1/be_it.mp3"
     }
   },
   {
@@ -150,13 +168,15 @@
       "english": "walk",
       "french": "aller",
       "swedish": "gå",
-      "portuguese-br": "ir"
+      "portuguese-br": "ir",
+      "italian": "camminare"
     },
     "audio": {
       "english": "sound/verbs_1/walk.mp3",
       "french": "sound/verbs_1/walk_fr.mp3",
       "swedish": "sound/verbs_1/walk_sw.mp3",
-      "portuguese-br": "sound/verbs_1/walk_po-br.mp3"
+      "portuguese-br": "sound/verbs_1/walk_po-br.mp3",
+      "italian": "sound/verbs_1/walk_it.mp3"
     }
   }
 ]

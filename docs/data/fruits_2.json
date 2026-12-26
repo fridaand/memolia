@@ -6,13 +6,15 @@
       "english": "acai",
       "french": "l'açaï",
       "swedish": "acai",
-      "portuguese-br": "o açaí"
+      "portuguese-br": "o açaí",
+      "italian": "açaí"
     },
     "audio": {
       "english": "sound/fruits_2/acai.mp3",
       "french": "sound/fruits_2/acai_fr.mp3",
       "swedish": "sound/fruits_2/acai_sw.mp3",
-      "portuguese-br": "sound/fruits_2/acai_po-br.mp3"
+      "portuguese-br": "sound/fruits_2/acai_po-br.mp3",
+      "italian": "sound/fruits_2/acai_it.mp3"
     }
   },
   {
@@ -22,13 +24,15 @@
       "english": "apricot",
       "french": "l'abricot",
       "swedish": "aprikos",
-      "portuguese-br": "o damasco"
+      "portuguese-br": "o damasco",
+      "italian": "albicocca"
     },
     "audio": {
       "english": "sound/fruits_2/apricot.mp3",
       "french": "sound/fruits_2/apricot_fr.mp3",
       "swedish": "sound/fruits_2/apricot_sw.mp3",
-      "portuguese-br": "sound/fruits_2/apricot_po-br.mp3"
+      "portuguese-br": "sound/fruits_2/apricot_po-br.mp3",
+      "italian": "sound/fruits_2/apricot_it.mp3"
     }
   },
   {
@@ -38,13 +42,15 @@
       "english": "lemon",
       "french": "le citron",
       "swedish": "citron",
-      "portuguese-br": "o limão"
+      "portuguese-br": "o limão",
+      "italian": "limone"
     },
     "audio": {
       "english": "sound/fruits_2/lemon.mp3",
       "french": "sound/fruits_2/lemon_fr.mp3",
       "swedish": "sound/fruits_2/lemon_sw.mp3",
-      "portuguese-br": "sound/fruits_2/lemon_po-br.mp3"
+      "portuguese-br": "sound/fruits_2/lemon_po-br.mp3",
+      "italian": "sound/fruits_2/lemon_it.mp3"
     }
   },
   {
@@ -54,13 +60,15 @@
       "english": "lime",
       "french": "le citron vert",
       "swedish": "lime",
-      "portuguese-br": "o limão verde"
+      "portuguese-br": "o limão verde",
+      "italian": "lime"
     },
     "audio": {
       "english": "sound/fruits_2/lime.mp3",
       "french": "sound/fruits_2/lime_fr.mp3",
       "swedish": "sound/fruits_2/lime_sw.mp3",
-      "portuguese-br": "sound/fruits_2/lime_po-br.mp3"
+      "portuguese-br": "sound/fruits_2/lime_po-br.mp3",
+      "italian": "sound/fruits_2/lime_it.mp3"
     }
   },
   {
@@ -70,13 +78,15 @@
       "english": "mango",
       "french": "la mangue",
       "swedish": "mango",
-      "portuguese-br": "a manga"
+      "portuguese-br": "a manga",
+      "italian": "mango"
     },
     "audio": {
       "english": "sound/fruits_2/mango.mp3",
       "french": "sound/fruits_2/mango_fr.mp3",
       "swedish": "sound/fruits_2/mango_sw.mp3",
-      "portuguese-br": "sound/fruits_2/mango_po-br.mp3"
+      "portuguese-br": "sound/fruits_2/mango_po-br.mp3",
+      "italian": "sound/fruits_2/mango_it.mp3"
     }
   },
   {
@@ -86,13 +96,15 @@
       "english": "papaya",
       "french": "la papaye",
       "swedish": "papaya",
-      "portuguese-br": "a papaia"
+      "portuguese-br": "a papaia",
+      "italian": "papaya"
     },
     "audio": {
       "english": "sound/fruits_2/papaya.mp3",
       "french": "sound/fruits_2/papaya_fr.mp3",
       "swedish": "sound/fruits_2/papaya_sw.mp3",
-      "portuguese-br": "sound/fruits_2/papaya_po-br.mp3"
+      "portuguese-br": "sound/fruits_2/papaya_po-br.mp3",
+      "italian": "sound/fruits_2/papaya_it.mp3"
     }
   },
   {
@@ -102,13 +114,15 @@
       "english": "passion fruit",
       "french": "le fruit de la passion",
       "swedish": "passionsfrukt",
-      "portuguese-br": "o maracujá"
+      "portuguese-br": "o maracujá",
+      "italian": "frutto della passione"
     },
     "audio": {
       "english": "sound/fruits_2/passionfruit.mp3",
       "french": "sound/fruits_2/passionfruit_fr.mp3",
       "swedish": "sound/fruits_2/passionfruit_sw.mp3",
-      "portuguese-br": "sound/fruits_2/passionfruit_po-br.mp3"
+      "portuguese-br": "sound/fruits_2/passionfruit_po-br.mp3",
+      "italian": "sound/fruits_2/passionfruit_it.mp3"
     }
   },
   {
@@ -118,13 +132,15 @@
       "english": "plum",
       "french": "la prune",
       "swedish": "plommon",
-      "portuguese-br": "a ameixa"
+      "portuguese-br": "a ameixa",
+      "italian": "prugna"
     },
     "audio": {
       "english": "sound/fruits_2/plum.mp3",
       "french": "sound/fruits_2/plum_fr.mp3",
       "swedish": "sound/fruits_2/plum_sw.mp3",
-      "portuguese-br": "sound/fruits_2/plum_po-br.mp3"
+      "portuguese-br": "sound/fruits_2/plum_po-br.mp3",
+      "italian": "sound/fruits_2/plum_it.mp3"
     }
   },
   {
@@ -134,13 +150,15 @@
       "english": "coconut",
       "french": "la noix de coco",
       "swedish": "kokosnöt",
-      "portuguese-br": "o coco"
+      "portuguese-br": "o coco",
+      "italian": "noce di cocco"
     },
     "audio": {
       "english": "sound/fruits_2/coconut.mp3",
       "french": "sound/fruits_2/coconut_fr.mp3",
       "swedish": "sound/fruits_2/coconut_sw.mp3",
-      "portuguese-br": "sound/fruits_2/coconut_po-br.mp3"
+      "portuguese-br": "sound/fruits_2/coconut_po-br.mp3",
+      "italian": "sound/fruits_2/coconut_it.mp3"
     }
   },
   {
@@ -150,13 +168,15 @@
       "english": "watermelon",
       "french": "la pastèque",
       "swedish": "vattenmelon",
-      "portuguese-br": "a melancia"
+      "portuguese-br": "a melancia",
+      "italian": "anguria"
     },
     "audio": {
       "english": "sound/fruits_2/watermelon.mp3",
       "french": "sound/fruits_2/watermelon_fr.mp3",
       "swedish": "sound/fruits_2/watermelon_sw.mp3",
-      "portuguese-br": "sound/fruits_2/watermelon_po-br.mp3"
+      "portuguese-br": "sound/fruits_2/watermelon_po-br.mp3",
+      "italian": "sound/fruits_2/watermelon_it.mp3"
     }
   }
 ]

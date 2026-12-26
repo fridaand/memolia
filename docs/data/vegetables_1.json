@@ -6,13 +6,15 @@
       "english": "avocado",
       "french": "l'avocat",
       "swedish": "avokado",
-      "portuguese-br": "abacate"
+      "portuguese-br": "abacate",
+      "italian": "avocado"
     },
     "audio": {
       "english": "sound/vegetables_1/avocado.mp3",
       "french": "sound/vegetables_1/avocado_fr.mp3",
       "swedish": "sound/vegetables_1/avocado_sw.mp3",
-      "portuguese-br": "sound/vegetables_1/avocado_po-br.mp3"
+      "portuguese-br": "sound/vegetables_1/avocado_po-br.mp3",
+      "italian": "sound/vegetables_1/avocado_it.mp3"
     }
   },
   {
@@ -22,13 +24,15 @@
       "english": "beetroot",
       "french": "la betterave",
       "swedish": "rödbeta",
-      "portuguese-br": "beterraba"
+      "portuguese-br": "beterraba",
+      "italian": "barbabietola"
     },
     "audio": {
       "english": "sound/vegetables_1/beetroot.mp3",
       "french": "sound/vegetables_1/beetroot_fr.mp3",
       "swedish": "sound/vegetables_1/beetroot_sw.mp3",
-      "portuguese-br": "sound/vegetables_1/beetroot_po-br.mp3"
+      "portuguese-br": "sound/vegetables_1/beetroot_po-br.mp3",
+      "italian": "sound/vegetables_1/beetroot_it.mp3"
     }
   },
   {
@@ -38,13 +42,15 @@
       "english": "bell pepper",
       "french": "le poivron",
       "swedish": "paprika",
-      "portuguese-br": "pimentão"
+      "portuguese-br": "pimentão",
+      "italian": "peperone"
     },
     "audio": {
       "english": "sound/vegetables_1/bellpepper.mp3",
       "french": "sound/vegetables_1/bellpepper_fr.mp3",
       "swedish": "sound/vegetables_1/bellpepper_sw.mp3",
-      "portuguese-br": "sound/vegetables_1/bellpepper_po-br.mp3"
+      "portuguese-br": "sound/vegetables_1/bellpepper_po-br.mp3",
+      "italian": "sound/vegetables_1/bellpepper_it.mp3"
     }
   },
   {
@@ -54,13 +60,15 @@
       "english": "carrot",
       "french": "la carotte",
       "swedish": "morot",
-      "portuguese-br": "cenoura"
+      "portuguese-br": "cenoura",
+      "italian": "carota"
     },
     "audio": {
       "english": "sound/vegetables_1/carrot.mp3",
       "french": "sound/vegetables_1/carrot_fr.mp3",
       "swedish": "sound/vegetables_1/carrot_sw.mp3",
-      "portuguese-br": "sound/vegetables_1/carrot_po-br.mp3"
+      "portuguese-br": "sound/vegetables_1/carrot_po-br.mp3",
+      "italian": "sound/vegetables_1/carrot_it.mp3"
     }
   },
   {
@@ -70,13 +78,15 @@
       "english": "cucumber",
       "french": "le concombre",
       "swedish": "gurka",
-      "portuguese-br": "pepino"
+      "portuguese-br": "pepino",
+      "italian": "cetriolo"
     },
     "audio": {
       "english": "sound/vegetables_1/cucumber.mp3",
       "french": "sound/vegetables_1/cucumber_fr.mp3",
       "swedish": "sound/vegetables_1/cucumber_sw.mp3",
-      "portuguese-br": "sound/vegetables_1/cucumber_po-br.mp3"
+      "portuguese-br": "sound/vegetables_1/cucumber_po-br.mp3",
+      "italian": "sound/vegetables_1/cucumber_it.mp3"
     }
   },
   {
@@ -86,13 +96,15 @@
       "english": "eggplant",
       "french": "l'aubergine",
       "swedish": "aubergine",
-      "portuguese-br": "berinjela"
+      "portuguese-br": "berinjela",
+      "italian": "melanzana"
     },
     "audio": {
       "english": "sound/vegetables_1/eggplant.mp3",
       "french": "sound/vegetables_1/eggplant_fr.mp3",
       "swedish": "sound/vegetables_1/eggplant_sw.mp3",
-      "portuguese-br": "sound/vegetables_1/eggplant_po-br.mp3"
+      "portuguese-br": "sound/vegetables_1/eggplant_po-br.mp3",
+      "italian": "sound/vegetables_1/eggplant_it.mp3"
     }
   },
   {
@@ -102,13 +114,15 @@
       "english": "lettuce",
       "french": "la laitue",
       "swedish": "sallad",
-      "portuguese-br": "alface"
+      "portuguese-br": "alface",
+      "italian": "lattuga"
     },
     "audio": {
       "english": "sound/vegetables_1/lettuce.mp3",
       "french": "sound/vegetables_1/lettuce_fr.mp3",
       "swedish": "sound/vegetables_1/lettuce_sw.mp3",
-      "portuguese-br": "sound/vegetables_1/lettuce_po-br.mp3"
+      "portuguese-br": "sound/vegetables_1/lettuce_po-br.mp3",
+      "italian": "sound/vegetables_1/lettuce_it.mp3"
     }
   },
   {
@@ -118,13 +132,15 @@
       "english": "mushroom",
       "french": "le champignon",
       "swedish": "svamp",
-      "portuguese-br": "cogumelo"
+      "portuguese-br": "cogumelo",
+      "italian": "fungo"
     },
     "audio": {
       "english": "sound/vegetables_1/mushroom.mp3",
       "french": "sound/vegetables_1/mushroom_fr.mp3",
       "swedish": "sound/vegetables_1/mushroom_sw.mp3",
-      "portuguese-br": "sound/vegetables_1/mushroom_po-br.mp3"
+      "portuguese-br": "sound/vegetables_1/mushroom_po-br.mp3",
+      "italian": "sound/vegetables_1/mushroom_it.mp3"
     }
   },
   {
@@ -134,13 +150,15 @@
       "english": "onion",
       "french": "l'oignon",
       "swedish": "lök",
-      "portuguese-br": "cebola"
+      "portuguese-br": "cebola",
+      "italian": "cipolla"
     },
     "audio": {
       "english": "sound/vegetables_1/onion.mp3",
       "french": "sound/vegetables_1/onion_fr.mp3",
       "swedish": "sound/vegetables_1/onion_sw.mp3",
-      "portuguese-br": "sound/vegetables_1/onion_po-br.mp3"
+      "portuguese-br": "sound/vegetables_1/onion_po-br.mp3",
+      "italian": "sound/vegetables_1/onion_it.mp3"
     }
   },
   {
@@ -150,13 +168,15 @@
       "english": "tomato",
       "french": "la tomate",
       "swedish": "tomat",
-      "portuguese-br": "tomate"
+      "portuguese-br": "tomate",
+      "italian": "pomodoro"
     },
     "audio": {
       "english": "sound/vegetables_1/tomato.mp3",
       "french": "sound/vegetables_1/tomato_fr.mp3",
       "swedish": "sound/vegetables_1/tomato_sw.mp3",
-      "portuguese-br": "sound/vegetables_1/tomato_po-br.mp3"
+      "portuguese-br": "sound/vegetables_1/tomato_po-br.mp3",
+      "italian": "sound/vegetables_1/tomato_it.mp3"
     }
   }
 ]

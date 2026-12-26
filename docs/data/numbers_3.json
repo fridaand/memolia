@@ -6,13 +6,15 @@
       "english": "twenty",
       "french": "vingt",
       "swedish": "tjugo",
-      "portuguese-br": "vinte"
+      "portuguese-br": "vinte",
+      "italian": "venti"
     },
     "audio": {
       "english": "sound/numbers_3/twenty.mp3",
       "french": "sound/numbers_3/twenty_fr.mp3",
       "swedish": "sound/numbers_3/twenty_sw.mp3",
-      "portuguese-br": "sound/numbers_3/twenty_po-br.mp3"
+      "portuguese-br": "sound/numbers_3/twenty_po-br.mp3",
+      "italian": "sound/numbers_3/twenty_it.mp3"
     }
   },
   {
@@ -22,13 +24,15 @@
       "english": "thirty",
       "french": "trente",
       "swedish": "trettio",
-      "portuguese-br": "trinta"
+      "portuguese-br": "trinta",
+      "italian": "trenta"
     },
     "audio": {
       "english": "sound/numbers_3/thirty.mp3",
       "french": "sound/numbers_3/thirty_fr.mp3",
       "swedish": "sound/numbers_3/thirty_sw.mp3",
-      "portuguese-br": "sound/numbers_3/thirty_po-br.mp3"
+      "portuguese-br": "sound/numbers_3/thirty_po-br.mp3",
+      "italian": "sound/numbers_3/thirty_it.mp3"
     }
   },
   {
@@ -38,13 +42,15 @@
       "english": "forty",
       "french": "quarante",
       "swedish": "fyrtio",
-      "portuguese-br": "quarenta"
+      "portuguese-br": "quarenta",
+      "italian": "quaranta"
     },
     "audio": {
       "english": "sound/numbers_3/forty.mp3",
       "french": "sound/numbers_3/forty_fr.mp3",
       "swedish": "sound/numbers_3/forty_sw.mp3",
-      "portuguese-br": "sound/numbers_3/forty_po-br.mp3"
+      "portuguese-br": "sound/numbers_3/forty_po-br.mp3",
+      "italian": "sound/numbers_3/forty_it.mp3"
     }
   },
   {
@@ -54,13 +60,15 @@
       "english": "fifty",
       "french": "cinquante",
       "swedish": "femtio",
-      "portuguese-br": "cinquenta"
+      "portuguese-br": "cinquenta",
+      "italian": "cinquanta"
     },
     "audio": {
       "english": "sound/numbers_3/fifty.mp3",
       "french": "sound/numbers_3/fifty_fr.mp3",
       "swedish": "sound/numbers_3/fifty_sw.mp3",
-      "portuguese-br": "sound/numbers_3/fifty_po-br.mp3"
+      "portuguese-br": "sound/numbers_3/fifty_po-br.mp3",
+      "italian": "sound/numbers_3/fifty_it.mp3"
     }
   },
   {
@@ -70,13 +78,15 @@
       "english": "sixty",
       "french": "soixante",
       "swedish": "sextio",
-      "portuguese-br": "sessenta"
+      "portuguese-br": "sessenta",
+      "italian": "sessanta"
     },
     "audio": {
       "english": "sound/numbers_3/sixty.mp3",
       "french": "sound/numbers_3/sixty_fr.mp3",
       "swedish": "sound/numbers_3/sixty_sw.mp3",
-      "portuguese-br": "sound/numbers_3/sixty_po-br.mp3"
+      "portuguese-br": "sound/numbers_3/sixty_po-br.mp3",
+      "italian": "sound/numbers_3/sixty_it.mp3"
     }
   },
   {
@@ -86,13 +96,15 @@
       "english": "seventy",
       "french": "soixante-dix",
       "swedish": "sjuttio",
-      "portuguese-br": "setenta"
+      "portuguese-br": "setenta",
+      "italian": "settanta"
     },
     "audio": {
       "english": "sound/numbers_3/seventy.mp3",
       "french": "sound/numbers_3/seventy_fr.mp3",
       "swedish": "sound/numbers_3/seventy_sw.mp3",
-      "portuguese-br": "sound/numbers_3/seventy_po-br.mp3"
+      "portuguese-br": "sound/numbers_3/seventy_po-br.mp3",
+      "italian": "sound/numbers_3/seventy_it.mp3"
     }
   },
   {
@@ -102,13 +114,15 @@
       "english": "eighty",
       "french": "quatre-vingts",
       "swedish": "åttio",
-      "portuguese-br": "oitenta"
+      "portuguese-br": "oitenta",
+      "italian": "ottanta"
     },
     "audio": {
       "english": "sound/numbers_3/eighty.mp3",
       "french": "sound/numbers_3/eighty_fr.mp3",
       "swedish": "sound/numbers_3/eighty_sw.mp3",
-      "portuguese-br": "sound/numbers_3/eighty_po-br.mp3"
+      "portuguese-br": "sound/numbers_3/eighty_po-br.mp3",
+      "italian": "sound/numbers_3/eighty_it.mp3"
     }
   },
   {
@@ -118,13 +132,15 @@
       "english": "ninety",
       "french": "quatre-vingt-dix",
       "swedish": "nittio",
-      "portuguese-br": "noventa"
+      "portuguese-br": "noventa",
+      "italian": "novanta"
     },
     "audio": {
       "english": "sound/numbers_3/ninety.mp3",
       "french": "sound/numbers_3/ninety_fr.mp3",
       "swedish": "sound/numbers_3/ninety_sw.mp3",
-      "portuguese-br": "sound/numbers_3/ninety_po-br.mp3"
+      "portuguese-br": "sound/numbers_3/ninety_po-br.mp3",
+      "italian": "sound/numbers_3/ninety_it.mp3"
     }
   },
   {
@@ -134,13 +150,15 @@
       "english": "hundred",
       "french": "cent",
       "swedish": "hundra",
-      "portuguese-br": "cem"
+      "portuguese-br": "cem",
+      "italian": "cento"
     },
     "audio": {
       "english": "sound/numbers_3/hundred.mp3",
       "french": "sound/numbers_3/hundred_fr.mp3",
       "swedish": "sound/numbers_3/hundred_sw.mp3",
-      "portuguese-br": "sound/numbers_3/hundred_po-br.mp3"
+      "portuguese-br": "sound/numbers_3/hundred_po-br.mp3",
+      "italian": "sound/numbers_3/hundred_it.mp3"
     }
   },
   {
@@ -150,13 +168,15 @@
       "english": "thousand",
       "french": "mille",
       "swedish": "tusen",
-      "portuguese-br": "mil"
+      "portuguese-br": "mil",
+      "italian": "mille"
     },
     "audio": {
       "english": "sound/numbers_3/thousand.mp3",
       "french": "sound/numbers_3/thousand_fr.mp3",
       "swedish": "sound/numbers_3/thousand_sw.mp3",
-      "portuguese-br": "sound/numbers_3/thousand_po-br.mp3"
+      "portuguese-br": "sound/numbers_3/thousand_po-br.mp3",
+      "italian": "sound/numbers_3/thousand_it.mp3"
     }
   }
 ]

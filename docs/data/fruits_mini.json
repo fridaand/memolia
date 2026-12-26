@@ -6,13 +6,15 @@
       "english": "apple",
       "french": "la pomme",
       "swedish": "äpple",
-      "portuguese-br": "maçã"
+      "portuguese-br": "maçã",
+      "italian": "mela"
     },
     "audio": {
       "english": "sound/fruits_1/apple.mp3",
       "french": "sound/fruits_1/apple_fr.mp3",
       "swedish": "sound/fruits_1/apple_sw.mp3",
-      "portuguese-br": "sound/fruits_1/apple_po-br.mp3"
+      "portuguese-br": "sound/fruits_1/apple_po-br.mp3",
+      "italian": "sound/fruits_1/apple_it.mp3"
     }
   },
   {
@@ -22,13 +24,15 @@
       "english": "orange",
       "french": "l'orange",
       "swedish": "apelsin",
-      "portuguese-br": "laranja"
+      "portuguese-br": "laranja",
+      "italian": "arancia"
     },
     "audio": {
       "english": "sound/fruits_1/orange.mp3",
       "french": "sound/fruits_1/orange_fr.mp3",
       "swedish": "sound/fruits_1/orange_sw.mp3",
-      "portuguese-br": "sound/fruits_1/orange_po-br.mp3"
+      "portuguese-br": "sound/fruits_1/orange_po-br.mp3",
+      "italian": "sound/fruits_1/orange_it.mp3"
     }
   }
 ]

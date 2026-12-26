@@ -6,13 +6,15 @@
       "english": "burger",
       "french": "le burger",
       "swedish": "burgare",
-      "portuguese-br": "hambúrguer"
+      "portuguese-br": "hambúrguer",
+      "italian": "hamburger"
     },
     "audio": {
       "english": "sound/dishes_1/burger.mp3",
       "french": "sound/dishes_1/burger_fr.mp3",
       "swedish": "sound/dishes_1/burger_sw.mp3",
-      "portuguese-br": "sound/dishes_1/burger_po-br.mp3"
+      "portuguese-br": "sound/dishes_1/burger_po-br.mp3",
+      "italian": "sound/dishes_1/burger_it.mp3"
     }
   },
   {
@@ -22,13 +24,15 @@
       "english": "pancakes",
       "french": "les crêpes",
       "swedish": "pannkakor",
-      "portuguese-br": "panquecas"
+      "portuguese-br": "panquecas",
+      "italian": "pancake"
     },
     "audio": {
       "english": "sound/dishes_1/pancakes.mp3",
       "french": "sound/dishes_1/pancakes_fr.mp3",
       "swedish": "sound/dishes_1/pancakes_sw.mp3",
-      "portuguese-br": "sound/dishes_1/pancakes_po-br.mp3"
+      "portuguese-br": "sound/dishes_1/pancakes_po-br.mp3",
+      "italian": "sound/dishes_1/pancakes_it.mp3"
     }
   },
   {
@@ -38,13 +42,15 @@
       "english": "pasta",
       "french": "les pâtes",
       "swedish": "pasta",
-      "portuguese-br": "massa"
+      "portuguese-br": "massa",
+      "italian": "pasta"
     },
     "audio": {
       "english": "sound/dishes_1/pasta.mp3",
       "french": "sound/dishes_1/pasta_fr.mp3",
       "swedish": "sound/dishes_1/pasta_sw.mp3",
-      "portuguese-br": "sound/dishes_1/pasta_po-br.mp3"
+      "portuguese-br": "sound/dishes_1/pasta_po-br.mp3",
+      "italian": "sound/dishes_1/pasta_it.mp3"
     }
   },
   {
@@ -54,13 +60,15 @@
       "english": "pie",
       "french": "la tarte",
       "swedish": "paj",
-      "portuguese-br": "torta"
+      "portuguese-br": "torta",
+      "italian": "torta"
     },
     "audio": {
       "english": "sound/dishes_1/pie.mp3",
       "french": "sound/dishes_1/pie_fr.mp3",
       "swedish": "sound/dishes_1/pie_sw.mp3",
-      "portuguese-br": "sound/dishes_1/pie_po-br.mp3"
+      "portuguese-br": "sound/dishes_1/pie_po-br.mp3",
+      "italian": "sound/dishes_1/pie_it.mp3"
     }
   },
   {
@@ -70,13 +78,15 @@
       "english": "pizza",
       "french": "la pizza",
       "swedish": "pizza",
-      "portuguese-br": "pizza"
+      "portuguese-br": "pizza",
+      "italian": "pizza"
     },
     "audio": {
       "english": "sound/dishes_1/pizza.mp3",
       "french": "sound/dishes_1/pizza_fr.mp3",
       "swedish": "sound/dishes_1/pizza_sw.mp3",
-      "portuguese-br": "sound/dishes_1/pizza_po-br.mp3"
+      "portuguese-br": "sound/dishes_1/pizza_po-br.mp3",
+      "italian": "sound/dishes_1/pizza_it.mp3"
     }
   },
   {
@@ -86,13 +96,15 @@
       "english": "salad",
       "french": "la salade",
       "swedish": "sallad",
-      "portuguese-br": "salada"
+      "portuguese-br": "salada",
+      "italian": "insalata"
     },
     "audio": {
       "english": "sound/dishes_1/salad.mp3",
       "french": "sound/dishes_1/salad_fr.mp3",
       "swedish": "sound/dishes_1/salad_sw.mp3",
-      "portuguese-br": "sound/dishes_1/salad_po-br.mp3"
+      "portuguese-br": "sound/dishes_1/salad_po-br.mp3",
+      "italian": "sound/dishes_1/salad_it.mp3"
     }
   },
   {
@@ -102,13 +114,15 @@
       "english": "soup",
       "french": "la soupe",
       "swedish": "soppa",
-      "portuguese-br": "sopa"
+      "portuguese-br": "sopa",
+      "italian": "zuppa"
     },
     "audio": {
       "english": "sound/dishes_1/soup.mp3",
       "french": "sound/dishes_1/soup_fr.mp3",
       "swedish": "sound/dishes_1/soup_sw.mp3",
-      "portuguese-br": "sound/dishes_1/soup_po-br.mp3"
+      "portuguese-br": "sound/dishes_1/soup_po-br.mp3",
+      "italian": "sound/dishes_1/soup_it.mp3"
     }
   },
   {
@@ -118,13 +132,15 @@
       "english": "taco",
       "french": "le taco",
       "swedish": "taco",
-      "portuguese-br": "taco"
+      "portuguese-br": "taco",
+      "italian": "taco"
     },
     "audio": {
       "english": "sound/dishes_1/taco.mp3",
       "french": "sound/dishes_1/taco_fr.mp3",
       "swedish": "sound/dishes_1/taco_sw.mp3",
-      "portuguese-br": "sound/dishes_1/taco_po-br.mp3"
+      "portuguese-br": "sound/dishes_1/taco_po-br.mp3",
+      "italian": "sound/dishes_1/taco_it.mp3"
     }
   },
   {
@@ -134,13 +150,15 @@
       "english": "wok",
       "french": "le wok",
       "swedish": "wok",
-      "portuguese-br": "wok"
+      "portuguese-br": "wok",
+      "italian": "wok"
     },
     "audio": {
       "english": "sound/dishes_1/wok.mp3",
       "french": "sound/dishes_1/wok_fr.mp3",
       "swedish": "sound/dishes_1/wok_sw.mp3",
-      "portuguese-br": "sound/dishes_1/wok_po-br.mp3"
+      "portuguese-br": "sound/dishes_1/wok_po-br.mp3",
+      "italian": "sound/dishes_1/wok_it.mp3"
     }
   },
   {
@@ -150,13 +168,15 @@
       "english": "wrap",
       "french": "le wrap",
       "swedish": "rulle",
-      "portuguese-br": "wrap"
+      "portuguese-br": "wrap",
+      "italian": "piadina"
     },
     "audio": {
       "english": "sound/dishes_1/wrap.mp3",
       "french": "sound/dishes_1/wrap_fr.mp3",
       "swedish": "sound/dishes_1/wrap_sw.mp3",
-      "portuguese-br": "sound/dishes_1/wrap_po-br.mp3"
+      "portuguese-br": "sound/dishes_1/wrap_po-br.mp3",
+      "italian": "sound/dishes_1/wrap_it.mp3"
     }
   }
 ]

@@ -103,6 +103,8 @@ function generateCards(cardsForBoard) {
 
         if (currentLanguage === "french") {
           audioLanguage = "french";
+        } else if (currentLanguage === "italian") {
+          audioLanguage = "italian";
         } else if (currentLanguage === "swedish") {
           audioLanguage = "swedish";
         } else if (currentLanguage === "portuguese-br") {
@@ -263,7 +265,7 @@ function showGameInfo() {
 function getRandomMessage() {
   const timeTaken = parseInt(
     document.querySelector(".info-seconds").textContent,
-    10
+    10,
   );
 
   if (timeTaken < 45) {

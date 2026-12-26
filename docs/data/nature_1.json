@@ -6,13 +6,15 @@
       "english": "animals",
       "french": "les animaux",
       "swedish": "djur",
-      "portuguese-br": "os animais"
+      "portuguese-br": "os animais",
+      "italian": "animali"
     },
     "audio": {
       "english": "sound/nature_1/animals.mp3",
       "french": "sound/nature_1/animals_fr.mp3",
       "swedish": "sound/nature_1/animals_sw.mp3",
-      "portuguese-br": "sound/nature_1/animals_po-br.mp3"
+      "portuguese-br": "sound/nature_1/animals_po-br.mp3",
+      "italian": "sound/nature_1/animals_it.mp3"
     }
   },
   {
@@ -22,13 +24,15 @@
       "english": "flower",
       "french": "la fleur",
       "swedish": "blomma",
-      "portuguese-br": "a flor"
+      "portuguese-br": "a flor",
+      "italian": "fiore"
     },
     "audio": {
       "english": "sound/nature_1/flower.mp3",
       "french": "sound/nature_1/flower_fr.mp3",
       "swedish": "sound/nature_1/flower_sw.mp3",
-      "portuguese-br": "sound/nature_1/flower_po-br.mp3"
+      "portuguese-br": "sound/nature_1/flower_po-br.mp3",
+      "italian": "sound/nature_1/flower_it.mp3"
     }
   },
   {
@@ -38,13 +42,15 @@
       "english": "forest",
       "french": "la forêt",
       "swedish": "skog",
-      "portuguese-br": "a floresta"
+      "portuguese-br": "a floresta",
+      "italian": "foresta"
     },
     "audio": {
       "english": "sound/nature_1/forest.mp3",
       "french": "sound/nature_1/forest_fr.mp3",
       "swedish": "sound/nature_1/forest_sw.mp3",
-      "portuguese-br": "sound/nature_1/forest_po-br.mp3"
+      "portuguese-br": "sound/nature_1/forest_po-br.mp3",
+      "italian": "sound/nature_1/forest_it.mp3"
     }
   },
   {
@@ -54,13 +60,15 @@
       "english": "lake",
       "french": "le lac",
       "swedish": "sjö",
-      "portuguese-br": "o lago"
+      "portuguese-br": "o lago",
+      "italian": "lago"
     },
     "audio": {
       "english": "sound/nature_1/lake.mp3",
       "french": "sound/nature_1/lake_fr.mp3",
       "swedish": "sound/nature_1/lake_sw.mp3",
-      "portuguese-br": "sound/nature_1/lake_po-br.mp3"
+      "portuguese-br": "sound/nature_1/lake_po-br.mp3",
+      "italian": "sound/nature_1/lake_it.mp3"
     }
   },
   {
@@ -70,13 +78,15 @@
       "english": "mountain",
       "french": "la montagne",
       "swedish": "berg",
-      "portuguese-br": "a montanha"
+      "portuguese-br": "a montanha",
+      "italian": "montagna"
     },
     "audio": {
       "english": "sound/nature_1/mountain.mp3",
       "french": "sound/nature_1/mountain_fr.mp3",
       "swedish": "sound/nature_1/mountain_sw.mp3",
-      "portuguese-br": "sound/nature_1/mountain_po-br.mp3"
+      "portuguese-br": "sound/nature_1/mountain_po-br.mp3",
+      "italian": "sound/nature_1/mountain_it.mp3"
     }
   },
   {
@@ -86,13 +96,15 @@
       "english": "path",
       "french": "le chemin",
       "swedish": "stig",
-      "portuguese-br": "o caminho"
+      "portuguese-br": "o caminho",
+      "italian": "sentiero"
     },
     "audio": {
       "english": "sound/nature_1/path.mp3",
       "french": "sound/nature_1/path_fr.mp3",
       "swedish": "sound/nature_1/path_sw.mp3",
-      "portuguese-br": "sound/nature_1/path_po-br.mp3"
+      "portuguese-br": "sound/nature_1/path_po-br.mp3",
+      "italian": "sound/nature_1/path_it.mp3"
     }
   },
   {
@@ -102,13 +114,15 @@
       "english": "river",
       "french": "la rivière",
       "swedish": "flod",
-      "portuguese-br": "o rio"
+      "portuguese-br": "o rio",
+      "italian": "fiume"
     },
     "audio": {
       "english": "sound/nature_1/river.mp3",
       "french": "sound/nature_1/river_fr.mp3",
       "swedish": "sound/nature_1/river_sw.mp3",
-      "portuguese-br": "sound/nature_1/river_po-br.mp3"
+      "portuguese-br": "sound/nature_1/river_po-br.mp3",
+      "italian": "sound/nature_1/river_it.mp3"
     }
   },
   {
@@ -118,13 +132,15 @@
       "english": "sea",
       "french": "la mer",
       "swedish": "hav",
-      "portuguese-br": "o mar"
+      "portuguese-br": "o mar",
+      "italian": "mare"
     },
     "audio": {
       "english": "sound/nature_1/sea.mp3",
       "french": "sound/nature_1/sea_fr.mp3",
       "swedish": "sound/nature_1/sea_sw.mp3",
-      "portuguese-br": "sound/nature_1/sea_po-br.mp3"
+      "portuguese-br": "sound/nature_1/sea_po-br.mp3",
+      "italian": "sound/nature_1/sea_it.mp3"
     }
   },
   {
@@ -134,13 +150,15 @@
       "english": "sky",
       "french": "le ciel",
       "swedish": "himmel",
-      "portuguese-br": "o céu"
+      "portuguese-br": "o céu",
+      "italian": "cielo"
     },
     "audio": {
       "english": "sound/nature_1/sky.mp3",
       "french": "sound/nature_1/sky_fr.mp3",
       "swedish": "sound/nature_1/sky_sw.mp3",
-      "portuguese-br": "sound/nature_1/sky_po-br.mp3"
+      "portuguese-br": "sound/nature_1/sky_po-br.mp3",
+      "italian": "sound/nature_1/sky_it.mp3"
     }
   },
   {
@@ -150,13 +168,15 @@
       "english": "tree",
       "french": "l'arbre",
       "swedish": "träd",
-      "portuguese-br": "a árvore"
+      "portuguese-br": "a árvore",
+      "italian": "albero"
     },
     "audio": {
       "english": "sound/nature_1/tree.mp3",
       "french": "sound/nature_1/tree_fr.mp3",
       "swedish": "sound/nature_1/tree_sw.mp3",
-      "portuguese-br": "sound/nature_1/tree_po-br.mp3"
+      "portuguese-br": "sound/nature_1/tree_po-br.mp3",
+      "italian": "sound/nature_1/tree_it.mp3"
     }
   }
 ]
